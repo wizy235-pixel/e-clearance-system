@@ -1,0 +1,201 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#0b63ce;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover,
+.active{
+color:#0b63ce;
+}
+
+/* Hero */
+
+.hero{
+background:linear-gradient(135deg,#0b63ce,#4da3ff);
+color:white;
+text-align:center;
+padding:90px 20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+}
+
+/* Cards */
+
+.about-container{
+padding:70px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+color:#0b63ce;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.8;
+color:#666;
+}
+
+/* Features */
+
+.features{
+padding:70px 8%;
+text-align:center;
+}
+
+.features h2{
+font-size:38px;
+color:#083d77;
+margin-bottom:40px;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature-box{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.feature-box h3{
+margin-bottom:15px;
+color:#0b63ce;
+}
+
+/* Commitment */
+
+.team{
+padding:80px 8%;
+text-align:center;
+background:white;
+}
+
+.team h2{
+font-size:38px;
+margin-bottom:20px;
+color:#083d77;
+}
+
+.team p{
+max-width:800px;
+margin:auto;
+line-height:1.8;
+color:#666;
+margin-bottom:35px;
+}
+
+.home-btn{
+display:inline-block;
+text-decoration:none;
+background:#0b63ce;
+color:white;
+padding:15px 35px;
+border-radius:30px;
+transition:.3s;
+}
+
+.home-btn:hover{
+background:#084c9d;
+}
+
+/* Footer */
+
+footer{
+background:#083d77;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.features h2,
+.team h2{
+font-size:30px;
+}
+
+}
