@@ -1,0 +1,365 @@
+/* ==========================================
+   GLOBAL
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef4ff;
+    color:#333;
+}
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar{
+    width:270px;
+    background:linear-gradient(180deg,#0b63ce,#083d77);
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+    height:100vh;
+    padding:30px 20px;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.logo i{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.logo h2{
+    font-size:24px;
+}
+
+.logo p{
+    opacity:.8;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin:12px 0;
+}
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,.15);
+}
+
+.sidebar .active a{
+    background:white;
+    color:#0b63ce;
+    font-weight:600;
+}
+
+/* ==========================================
+   MAIN
+========================================== */
+
+.main-content{
+    flex:1;
+    margin-left:270px;
+    padding:35px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+}
+
+.topbar h1{
+    color:#083d77;
+}
+
+.topbar p{
+    color:#666;
+}
+
+#searchDepartment{
+    padding:14px;
+    width:260px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+/* ==========================================
+   DEPARTMENT CARDS
+========================================== */
+
+.department-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.department-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.department-card:hover{
+    transform:translateY(-8px);
+}
+
+.department-card i{
+    font-size:50px;
+    color:#0b63ce;
+    margin-bottom:15px;
+}
+
+.department-card h3{
+    color:#083d77;
+    margin-bottom:10px;
+}
+
+.department-card p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.openBtn{
+    background:#0b63ce;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.openBtn:hover{
+    background:#084c9d;
+}
+/* ==========================================
+   MODAL
+========================================== */
+
+.modal{
+
+    display:none;
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    z-index:1000;
+
+}
+
+.modal-content{
+
+    background:white;
+    width:95%;
+    max-width:700px;
+    border-radius:20px;
+    padding:30px;
+    animation:popup .3s ease;
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.modal-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+
+}
+
+.modal-header h2{
+
+    color:#083d77;
+
+}
+
+.close{
+
+    font-size:35px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.close:hover{
+
+    color:#dc2626;
+    transform:rotate(90deg);
+
+}
+
+/* ==========================================
+   INFO CARDS
+========================================== */
+
+.department-info{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    margin-bottom:30px;
+
+}
+
+.info-card{
+
+    background:#f5f9ff;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+
+}
+
+.info-card h3{
+
+    color:#0b63ce;
+    margin-bottom:10px;
+    font-size:16px;
+
+}
+
+.info-card p{
+
+    font-size:30px;
+    font-weight:700;
+    color:#083d77;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.modal-buttons{
+
+    display:flex;
+    justify-content:flex-end;
+
+}
+
+.closeBtn{
+
+    background:#0b63ce;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.closeBtn:hover{
+
+    background:#084c9d;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .dashboard{
+
+        flex-direction:column;
+
+    }
+
+    .sidebar{
+
+        position:relative;
+        width:100%;
+        height:auto;
+
+    }
+
+    .main-content{
+
+        margin-left:0;
+        padding:20px;
+
+    }
+
+    .topbar{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    #searchDepartment{
+
+        width:100%;
+
+    }
+
+    .modal-buttons{
+
+        justify-content:center;
+
+    }
+
+}

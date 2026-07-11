@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Students | E-Clearance System</title>
+
+<link rel="stylesheet" href="css/students.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-user-shield"></i>
+
+<h2>E-Clearance</h2>
+
+<p>Staff Portal</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="Staff Dashboard.html">
+<i class="fa-solid fa-house"></i>
+<span>Dashboard</span>
+</a>
+</li>
+
+<li>
+<a href="Pending Requests.html">
+<i class="fa-solid fa-file-circle-check"></i>
+<span>Pending Requests</span>
+</a>
+</li>
+
+<li class="active">
+<a href="Students.html">
+<i class="fa-solid fa-user-graduate"></i>
+<span>Students</span>
+</a>
+</li>
+
+<li>
+<a href="Departments.html">
+<i class="fa-solid fa-building"></i>
+<span>Departments</span>
+</a>
+</li>
+
+<li>
+<a href="Reports.html">
+<i class="fa-solid fa-chart-column"></i>
+<span>Reports</span>
+</a>
+</li>
+
+<li>
+<a href="Notifications.html">
+<i class="fa-solid fa-bell"></i>
+<span>Notifications</span>
+</a>
+</li>
+
+<li>
+<a href="Settings.html">
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</a>
+</li>
+
+<li>
+<a href="../index.html">
+<i class="fa-solid fa-right-from-bracket"></i>
+<span>Logout</span>
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Students</h1>
+
+<p>Manage all registered students.</p>
+
+</div>
+
+<div class="top-actions">
+
+<input
+type="text"
+id="searchStudent"
+placeholder="Search student...">
+
+<select id="departmentFilter">
+
+<option>All Departments</option>
+
+<option>Computer Science</option>
+
+<option>Library</option>
+
+<option>Medical</option>
+
+<option>Faculty</option>
+
+<option>Bursary</option>
+
+</select>
+
+</div>
+
+</header>
+
+<section class="table-card">
+
+<table id="studentTable">
+
+<thead>
+
+<tr>
+
+<th>Photo</th>
+
+<th>Name</th>
+
+<th>Student ID</th>
+
+<th>Department</th>
+
+<th>Level</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><img src="https://i.pravatar.cc/60?img=12"></td>
+
+<td>Wisdom Eke</td>
+
+<td>CSC/2024/001</td>
+
+<td>Computer Science</td>
+
+<td>200</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td><img src="https://i.pravatar.cc/60?img=5"></td>
+
+<td>Chiamaka Okafor</td>
+
+<td>CSC/2024/002</td>
+
+<td>Library</td>
+
+<td>300</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+<tr>
+
+<td><img src="https://i.pravatar.cc/60?img=15"></td>
+
+<td>David Musa</td>
+
+<td>CSC/2024/003</td>
+
+<td>Medical</td>
+
+<td>400</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td><img src="https://i.pravatar.cc/60?img=25"></td>
+
+<td>Blessing Nwosu</td>
+
+<td>CSC/2024/004</td>
+
+<td>Bursary</td>
+
+<td>100</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td><img src="https://i.pravatar.cc/60?img=30"></td>
+
+<td>Samuel Adeyemi</td>
+
+<td>CSC/2024/005</td>
+
+<td>Faculty</td>
+
+<td>300</td>
+
+<td><span class="rejected">Rejected</span></td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- STUDENT PROFILE MODAL -->
+
+<div id="studentModal" class="modal">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2>Student Profile</h2>
+
+<span class="close">&times;</span>
+
+</div>
+
+<div class="student-profile">
+
+<img id="studentImage"
+src="https://i.pravatar.cc/120?img=12">
+
+<div>
+
+<h3 id="studentName">Wisdom Eke</h3>
+
+<p id="studentID">CSC/2024/001</p>
+
+</div>
+
+</div>
+
+<div class="details-grid">
+
+<div>
+
+<strong>Department</strong>
+
+<p id="studentDepartment">Computer Science</p>
+
+</div>
+
+<div>
+
+<strong>Level</strong>
+
+<p id="studentLevel">200 Level</p>
+
+</div>
+
+<div>
+
+<strong>Email</strong>
+
+<p id="studentEmail">
+wisdom@example.com
+</p>
+
+</div>
+
+<div>
+
+<strong>Phone</strong>
+
+<p id="studentPhone">
++234 801 234 5678
+</p>
+
+</div>
+
+<div>
+
+<strong>Status</strong>
+
+<p id="studentStatus">
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</p>
+
+</div>
+
+</div>
+
+<h3>Uploaded Documents</h3>
+
+<div class="documents">
+
+<div class="document">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+School Fees Receipt.pdf
+
+</div>
+
+<div class="document">
+
+<i class="fa-solid fa-id-card"></i>
+
+Student ID Card.jpg
+
+</div>
+
+<div class="document">
+
+<i class="fa-solid fa-book"></i>
+
+Library Clearance.pdf
+
+</div>
+
+</div>
+
+<div class="modal-buttons">
+
+<button id="closeBtn" class="closeBtn">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="Students.js"></script>
+
+</body>
+
+</html>

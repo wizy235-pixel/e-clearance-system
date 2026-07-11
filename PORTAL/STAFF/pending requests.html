@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pending Requests | E-Clearance</title>
+
+<link rel="stylesheet" href="css/Pending Requests.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- ===========================
+SIDEBAR
+=========================== -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-user-shield"></i>
+
+<h2>E-Clearance</h2>
+
+<p>Staff Portal</p>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="Staff Dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="Pending Requests.html">
+
+<i class="fa-solid fa-file-circle-check"></i>
+
+<span>Pending Requests</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="Students.html">
+
+<i class="fa-solid fa-user-graduate"></i>
+
+<span>Students</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="Departments.html">
+
+<i class="fa-solid fa-building"></i>
+
+<span>Departments</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="Reports.html">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<span>Reports</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="Notifications.html">
+
+<i class="fa-solid fa-bell"></i>
+
+<span>Notifications</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="Settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+<span>Settings</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="../index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- ===========================
+MAIN CONTENT
+=========================== -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Pending Clearance Requests</h1>
+
+<p>
+
+Review, approve or reject student clearance requests.
+
+</p>
+
+</div>
+
+<div class="top-actions">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search student...">
+
+<button id="exportBtn">
+
+<i class="fa-solid fa-download"></i>
+
+Export CSV
+
+</button>
+
+</div>
+
+</header>
+
+<!-- ===========================
+SUMMARY CARDS
+=========================== -->
+
+<section class="summary">
+
+<div class="summary-card">
+
+<i class="fa-solid fa-hourglass-half"></i>
+
+<h2 id="pendingCount">18</h2>
+
+<p>Pending</p>
+
+</div>
+
+<div class="summary-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2 id="approvedCount">45</h2>
+
+<p>Approved</p>
+
+</div>
+
+<div class="summary-card">
+
+<i class="fa-solid fa-circle-xmark"></i>
+
+<h2 id="rejectedCount">7</h2>
+
+<p>Rejected</p>
+
+</div>
+
+<div class="summary-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2 id="totalCount">70</h2>
+
+<p>Total Requests</p>
+
+</div>
+
+</section>
+
+<!-- ===========================
+REQUEST TABLE
+=========================== -->
+
+<section class="table-card">
+
+<div class="table-header">
+
+<h2>Student Requests</h2>
+
+<select id="departmentFilter">
+
+<option value="All">
+
+All Departments
+
+</option>
+
+<option>
+
+Computer Science
+
+</option>
+
+<option>
+
+Library
+
+</option>
+
+<option>
+
+Faculty
+
+</option>
+
+<option>
+
+Medical
+
+</option>
+
+<option>
+
+Bursary
+
+</option>
+
+</select>
+
+</div>
+
+<div class="table-container">
+
+<table id="requestTable">
+
+<thead>
+
+<tr>
+
+<th>Student</th>
+
+<th>ID</th>
+
+<th>Department</th>
+
+<th>Date</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Wisdom Eke</td>
+
+<td>CSC/2024/001</td>
+
+<td>Computer Science</td>
+
+<td>11 Jul 2026</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Chiamaka Okafor</td>
+
+<td>CSC/2024/002</td>
+
+<td>Library</td>
+
+<td>10 Jul 2026</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Samuel Adeyemi</td>
+
+<td>CSC/2024/003</td>
+
+<td>Medical</td>
+
+<td>09 Jul 2026</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Blessing Nwosu</td>
+
+<td>CSC/2024/004</td>
+
+<td>Faculty</td>
+
+<td>08 Jul 2026</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+<tr>
+
+<td>David Musa</td>
+
+<td>CSC/2024/005</td>
+
+<td>Bursary</td>
+
+<td>07 Jul 2026</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Esther Johnson</td>
+
+<td>CSC/2024/006</td>
+
+<td>Computer Science</td>
+
+<td>06 Jul 2026</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewBtn">
+
+<i class="fa-solid fa-eye"></i>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- ===========================
+STUDENT DETAILS MODAL
+=========================== -->
+
+<div id="studentModal" class="modal">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2>Student Clearance Details</h2>
+
+<span class="close">&times;</span>
+
+</div>
+
+<div class="student-profile">
+
+<img src="https://i.pravatar.cc/120?img=12" alt="Student">
+
+<div>
+
+<h3 id="studentName">Wisdom Eke</h3>
+
+<p id="studentID">CSC/2024/001</p>
+
+</div>
+
+</div>
+
+<div class="details-grid">
+
+<div>
+
+<strong>Department</strong>
+
+<p id="studentDepartment">Computer Science</p>
+
+</div>
+
+<div>
+
+<strong>Submitted</strong>
+
+<p id="studentDate">11 Jul 2026</p>
+
+</div>
+
+<div>
+
+<strong>Status</strong>
+
+<p id="studentStatus">Pending</p>
+
+</div>
+
+<div>
+
+<strong>Level</strong>
+
+<p>200 Level</p>
+
+</div>
+
+</div>
+
+<h3>Uploaded Documents</h3>
+
+<div class="documents">
+
+<div class="document">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+School Fees Receipt.pdf
+
+</div>
+
+<div class="document">
+
+<i class="fa-solid fa-image"></i>
+
+Student ID Card.jpg
+
+</div>
+
+<div class="document">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Library Clearance.pdf
+
+</div>
+
+</div>
+
+<h3>Staff Remark</h3>
+
+<textarea
+
+id="remark"
+
+placeholder="Type remarks here..."></textarea>
+
+<div class="modal-buttons">
+
+<button id="approveBtn" class="approveBtn">
+
+<i class="fa-solid fa-circle-check"></i>
+
+Approve
+
+</button>
+
+<button id="rejectBtn" class="rejectBtn">
+
+<i class="fa-solid fa-circle-xmark"></i>
+
+Reject
+
+</button>
+
+<button id="closeBtn" class="closeBtn">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="pending requests.js"></script>
+
+</body>
+
+</html>

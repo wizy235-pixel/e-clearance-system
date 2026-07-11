@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Departments | E-Clearance</title>
+
+<link rel="stylesheet" href="css/Departments.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-building"></i>
+
+<h2>E-Clearance</h2>
+
+<p>Staff Portal</p>
+
+</div>
+
+<ul>
+
+<li><a href="Staff Dashboard.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+
+<li><a href="Pending Requests.html"><i class="fa-solid fa-file-circle-check"></i><span>Pending Requests</span></a></li>
+
+<li><a href="Students.html"><i class="fa-solid fa-user-graduate"></i><span>Students</span></a></li>
+
+<li class="active"><a href="Departments.html"><i class="fa-solid fa-building"></i><span>Departments</span></a></li>
+
+<li><a href="Reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+
+<li><a href="Notifications.html"><i class="fa-solid fa-bell"></i><span>Notifications</span></a></li>
+
+<li><a href="Settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Departments</h1>
+
+<p>Manage all university departments.</p>
+
+</div>
+
+<input
+type="text"
+id="searchDepartment"
+placeholder="Search Department...">
+
+</header>
+
+<section class="department-grid">
+
+<div class="department-card">
+
+<i class="fa-solid fa-computer"></i>
+
+<h3>Computer Science</h3>
+
+<p>Students: 320</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+<div class="department-card">
+
+<i class="fa-solid fa-book"></i>
+
+<h3>Library</h3>
+
+<p>Students: 850</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+<div class="department-card">
+
+<i class="fa-solid fa-user-doctor"></i>
+
+<h3>Medical</h3>
+
+<p>Students: 210</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+<div class="department-card">
+
+<i class="fa-solid fa-money-bill"></i>
+
+<h3>Bursary</h3>
+
+<p>Students: 150</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+<div class="department-card">
+
+<i class="fa-solid fa-school"></i>
+
+<h3>Faculty</h3>
+
+<p>Students: 980</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+<div class="department-card">
+
+<i class="fa-solid fa-scale-balanced"></i>
+
+<h3>Examinations & Records</h3>
+
+<p>Students: 640</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+<div class="department-card">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<h3>Admissions</h3>
+
+<p>Students: 540</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+<div class="department-card">
+
+<i class="fa-solid fa-network-wired"></i>
+
+<h3>ICT Unit</h3>
+
+<p>Students: 430</p>
+
+<button class="openBtn">Open</button>
+
+</div>
+
+</section>
+
+<!-- Department Information Modal -->
+
+<div id="departmentModal" class="modal">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2 id="departmentTitle">Computer Science</h2>
+
+<span class="close">&times;</span>
+
+</div>
+
+<div class="department-info">
+
+<div class="info-card">
+
+<h3>Total Students</h3>
+
+<p id="totalStudents">320</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>Pending Clearance</h3>
+
+<p id="pendingStudents">45</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>Approved</h3>
+
+<p id="approvedStudents">260</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>Rejected</h3>
+
+<p id="rejectedStudents">15</p>
+
+</div>
+
+</div>
+
+<div class="modal-buttons">
+
+<button id="closeBtn" class="closeBtn">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="Departments.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reports | E-Clearance System</title>
+
+<link rel="stylesheet" href="css/Reports.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<h2>E-Clearance</h2>
+
+<p>Staff Portal</p>
+
+</div>
+
+<ul>
+
+<li><a href="Staff Dashboard.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+
+<li><a href="Pending Requests.html"><i class="fa-solid fa-file-circle-check"></i><span>Pending Requests</span></a></li>
+
+<li><a href="Students.html"><i class="fa-solid fa-user-graduate"></i><span>Students</span></a></li>
+
+<li><a href="Departments.html"><i class="fa-solid fa-building"></i><span>Departments</span></a></li>
+
+<li class="active"><a href="Reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+
+<li><a href="Notifications.html"><i class="fa-solid fa-bell"></i><span>Notifications</span></a></li>
+
+<li><a href="Settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Reports</h1>
+
+<p>Generate and export clearance reports.</p>
+
+</div>
+
+<button id="exportBtn">
+
+<i class="fa-solid fa-download"></i>
+
+Export Report
+
+</button>
+
+</header>
+
+<section class="report-cards">
+
+<div class="report-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>1,250</h2>
+
+<p>Total Students</p>
+
+</div>
+
+<div class="report-card">
+
+<i class="fa-solid fa-hourglass-half"></i>
+
+<h2>215</h2>
+
+<p>Pending Requests</p>
+
+</div>
+
+<div class="report-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>980</h2>
+
+<p>Approved</p>
+
+</div>
+
+<div class="report-card">
+
+<i class="fa-solid fa-circle-xmark"></i>
+
+<h2>55</h2>
+
+<p>Rejected</p>
+
+</div>
+
+</section>
+
+<section class="report-table">
+
+<h2>Recent Clearance Activities</h2>
+
+<table id="reportTable">
+
+<thead>
+
+<tr>
+
+<th>Student</th>
+
+<th>ID</th>
+
+<th>Department</th>
+
+<th>Status</th>
+
+<th>Date</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Wisdom Eke</td>
+
+<td>CSC/2024/001</td>
+
+<td>Computer Science</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td>12 Jul 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Chiamaka Okafor</td>
+
+<td>CSC/2024/002</td>
+
+<td>Library</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td>11 Jul 2026</td>
+
+</tr>
+
+<tr>
+
+<td>David Musa</td>
+
+<td>CSC/2024/003</td>
+
+<td>Medical</td>
+
+<td><span class="rejected">Rejected</span></td>
+
+<td>10 Jul 2026</td>
+
+</tr>
+<tr>
+
+<td>Blessing Nwosu</td>
+
+<td>CSC/2024/004</td>
+
+<td>Bursary</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td>10 Jul 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Samuel Adeyemi</td>
+
+<td>CSC/2024/005</td>
+
+<td>Faculty</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td>09 Jul 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Grace Obi</td>
+
+<td>CSC/2024/006</td>
+
+<td>Medical</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td>08 Jul 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Daniel James</td>
+
+<td>CSC/2024/007</td>
+
+<td>Library</td>
+
+<td><span class="rejected">Rejected</span></td>
+
+<td>07 Jul 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Esther Michael</td>
+
+<td>CSC/2024/008</td>
+
+<td>Computer Science</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td>06 Jul 2026</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="summary-card">
+
+<h2>Report Summary</h2>
+
+<p>
+
+The E-Clearance System currently has
+<strong>1,250</strong> registered students.
+
+<strong>980</strong> students have completed their clearance successfully,
+<strong>215</strong> requests are still pending review,
+while <strong>55</strong> requests were rejected due to incomplete or invalid documents.
+
+</p>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="Reports.js"></script>
+
+</body>
+
+</html>
