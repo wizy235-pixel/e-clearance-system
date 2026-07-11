@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | University E-Clearance</title>
+
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+     TOP NAVIGATION
+=========================== -->
+
+<nav>
+
+    <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>University E-Clearance</span>
+    </div>
+
+    <div class="nav-right">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input type="text" placeholder="Search...">
+
+        </div>
+
+        <button class="notification-btn">
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="student">
+
+            <img src="https://i.pravatar.cc/100?img=12"
+            alt="Student">
+
+            <div>
+
+                <h4>Wisdom Eke</h4>
+
+                <small>Student</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ===========================
+     MAIN CONTAINER
+=========================== -->
+
+<div class="container">
+
+<!-- ===========================
+     SIDEBAR
+=========================== -->
+
+<aside>
+
+    <div class="sidebar-title">
+
+        <h2>Student Portal</h2>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+
+            <a href="dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="clearance.html">
+
+                <i class="fa-solid fa-file-circle-check"></i>
+
+                <span>Clearance</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="profile.html">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>Profile</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="notifications.html">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <span>Notifications</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="settings.html">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>Settings</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="../index.html">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                <span>Back to Website</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- ===========================
+     DASHBOARD CONTENT
+=========================== -->
+
+<main>
+
+<section class="welcome">
+
+<div>
+
+<h1>Welcome Back, Wisdom 👋</h1>
+
+<p>
+
+Manage your university clearance from one secure portal.
+
+</p>
+
+</div>
+
+<button>
+
+Continue Clearance
+
+</button>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="statistics">
+
+<div class="stat-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>3</h2>
+
+<p>Approved</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-hourglass-half"></i>
+
+<h2>2</h2>
+
+<p>Pending</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-file-lines"></i>
+
+<h2>5</h2>
+
+<p>Departments</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h2>80%</h2>
+
+<p>Progress</p>
+
+</div>
+
+</section>
+
+<!-- Progress -->
+
+<section class="progress-section">
+
+<h2>Overall Clearance Progress</h2>
+
+<div class="progress-card">
+
+<div class="progress-bar">
+
+<div class="progress-fill"></div>
+
+</div>
+
+<p>80% Completed</p>
+
+</div>
+
+</section>
+
+<!-- Department Status -->
+
+<section class="departments">
+
+<h2>Department Status</h2>
+
+<div class="department-grid">
+
+<div class="department approved">
+
+<i class="fa-solid fa-book"></i>
+
+<h3>Library</h3>
+
+<span>Approved</span>
+
+</div>
+
+<div class="department pending">
+
+<i class="fa-solid fa-building-columns"></i>
+
+<h3>Bursary</h3>
+
+<span>Pending</span>
+
+</div>
+
+<div class="department approved">
+
+<i class="fa-solid fa-laptop"></i>
+
+<h3>ICT Unit</h3>
+
+<span>Approved</span>
+
+</div>
+
+<div class="department pending">
+
+<i class="fa-solid fa-user-graduate"></i>
+
+<h3>Student Affairs</h3>
+
+<span>Pending</span>
+
+</div>
+<div class="department approved">
+
+    <i class="fa-solid fa-school"></i>
+
+    <h3>Department</h3>
+
+    <span>Approved</span>
+
+</div>
+
+<div class="department pending">
+
+    <i class="fa-solid fa-bed"></i>
+
+    <h3>Hostel Unit</h3>
+
+    <span>Pending</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     QUICK ACTIONS
+=========================== -->
+
+<section class="quick-actions">
+
+<h2>Quick Actions</h2>
+
+<div class="action-grid">
+
+<a href="clearance.html" class="action-card">
+
+<i class="fa-solid fa-file-circle-check"></i>
+
+<h3>Continue Clearance</h3>
+
+<p>Complete your departmental clearance.</p>
+
+</a>
+
+<a href="profile.html" class="action-card">
+
+<i class="fa-solid fa-user"></i>
+
+<h3>My Profile</h3>
+
+<p>View and edit your information.</p>
+
+</a>
+
+<a href="notifications.html" class="action-card">
+
+<i class="fa-solid fa-bell"></i>
+
+<h3>Notifications</h3>
+
+<p>Check recent updates.</p>
+
+</a>
+
+<a href="../contact.html" class="action-card">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<h3>Contact Support</h3>
+
+<p>Need help? Reach us instantly.</p>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     RECENT ACTIVITY
+=========================== -->
+
+<section class="recent-activity">
+
+<h2>Recent Activity</h2>
+
+<div class="activity-list">
+
+<div class="activity-item">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<div>
+
+<h4>Library Clearance Approved</h4>
+
+<p>Today • 9:30 AM</p>
+
+</div>
+
+</div>
+
+<div class="activity-item">
+
+<i class="fa-solid fa-hourglass-half"></i>
+
+<div>
+
+<h4>Bursary Clearance Pending</h4>
+
+<p>Yesterday • 2:15 PM</p>
+
+</div>
+
+</div>
+
+<div class="activity-item">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+<div>
+
+<h4>Clearance Submitted Successfully</h4>
+
+<p>2 Days Ago</p>
+
+</div>
+
+</div>
+
+<div class="activity-item">
+
+<i class="fa-solid fa-envelope-open-text"></i>
+
+<div>
+
+<h4>Reminder Sent by ICT Unit</h4>
+
+<p>3 Days Ago</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     FOOTER
+=========================== -->
+
+<footer>
+
+<p>
+
+© 2026 University E-Clearance Portal | Designed by Team E-Clearance
+
+</p>
+
+</footer>
+
+</main>
+
+</div>
+<script src="js/theme.js"></script>
+
+</body>
+
+</html>

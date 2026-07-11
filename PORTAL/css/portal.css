@@ -1,0 +1,449 @@
+/* ===================================
+   UNIVERSITY E-CLEARANCE PORTAL
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --primary:#0b63ce;
+    --secondary:#083d77;
+    --light:#f5f8ff;
+    --white:#fff;
+    --text:#333;
+    --grey:#777;
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --radius:15px;
+    --transition:.35s ease;
+}
+
+body{
+    background:var(--light);
+    color:var(--text);
+}
+
+/* =======================
+   NAVIGATION
+======================= */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:75px;
+    background:var(--white);
+    box-shadow:var(--shadow);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:var(--primary);
+    font-size:22px;
+    font-weight:700;
+}
+
+.logo i{
+    font-size:28px;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    background:#eef4ff;
+    padding:12px 18px;
+    border-radius:50px;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    background:none;
+    width:220px;
+    margin-left:10px;
+}
+
+.notification-btn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#eef4ff;
+    color:var(--primary);
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.notification-btn:hover{
+    background:var(--primary);
+    color:white;
+}
+
+.student{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.student img{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    border:3px solid var(--primary);
+}
+
+.student h4{
+    font-size:15px;
+}
+
+.student small{
+    color:var(--grey);
+}
+
+/* =======================
+   LAYOUT
+======================= */
+
+.container{
+    display:flex;
+    margin-top:75px;
+}
+
+/* =======================
+   SIDEBAR
+======================= */
+
+aside{
+    width:250px;
+    min-height:100vh;
+    background:var(--secondary);
+    position:fixed;
+    left:0;
+    top:75px;
+    padding:30px 20px;
+}
+
+.sidebar-title{
+    color:white;
+    margin-bottom:35px;
+    text-align:center;
+}
+
+aside ul{
+    list-style:none;
+}
+
+aside li{
+    margin-bottom:12px;
+}
+
+aside a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+aside a:hover{
+    background:rgba(255,255,255,.15);
+    transform:translateX(6px);
+}
+
+.active a{
+    background:var(--primary);
+}
+
+aside i{
+    width:25px;
+    text-align:center;
+}
+
+/* =======================
+   MAIN CONTENT
+======================= */
+
+main{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    padding:35px;
+}
+
+/* =======================
+   HEADINGS
+======================= */
+
+h1,h2,h3{
+    color:var(--secondary);
+}
+
+/* =======================
+   BUTTON
+======================= */
+
+button{
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+/* =======================
+   LINKS
+======================= */
+
+a{
+    text-decoration:none;
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    color:var(--grey);
+    padding:20px;
+}
+
+/* =======================
+   SCROLLBAR
+======================= */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--primary);
+    border-radius:20px;
+}
+
+/* =======================
+   ANIMATIONS
+======================= */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(35px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+main>*{
+
+animation:fadeUp .8s ease;
+
+}
+
+/* =======================
+   TABLETS
+======================= */
+
+@media(max-width:991px){
+
+aside{
+
+width:90px;
+
+}
+
+aside span{
+
+display:none;
+
+}
+
+main{
+
+margin-left:90px;
+
+width:calc(100% - 90px);
+
+}
+
+.search-box{
+
+display:none;
+
+}
+
+.student div{
+
+display:none;
+
+}
+
+}
+
+/* =======================
+   MOBILE
+======================= */
+
+@media(max-width:768px){
+
+nav{
+
+padding:15px;
+
+}
+
+.logo{
+
+font-size:18px;
+
+}
+
+aside{
+
+display:none;
+
+}
+
+main{
+
+margin-left:0;
+
+width:100%;
+
+padding:20px;
+
+}
+
+}
+/* ===================================
+   DARK MODE
+=================================== */
+
+body.dark{
+    background:#0d1117;
+    color:#e6edf3;
+}
+
+/* Navbar */
+
+body.dark nav{
+    background:#161b22;
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+}
+
+body.dark .logo,
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4{
+    color:#ffffff;
+}
+
+body.dark p,
+body.dark small,
+body.dark span,
+body.dark label{
+    color:#c9d1d9;
+}
+
+/* Sidebar */
+
+body.dark aside{
+    background:#161b22;
+}
+
+/* Main */
+
+body.dark main{
+    background:#0d1117;
+}
+
+/* Search */
+
+body.dark .search-box{
+    background:#2d333b;
+}
+
+body.dark .search-box input{
+    color:#ffffff;
+}
+
+body.dark .search-box input::placeholder{
+    color:#aaa;
+}
+
+/* Notification Button */
+
+body.dark .notification-btn{
+    background:#2d333b;
+    color:white;
+}
+
+/* Cards */
+
+body.dark .profile-card,
+body.dark .setting-card,
+body.dark .notification-card,
+body.dark .profile-form,
+body.dark .status-card,
+body.dark .info-card,
+body.dark .progress-card,
+body.dark .dashboard-card,
+body.dark .clearance-card{
+
+    background:#1c2128;
+    color:white;
+
+}
+
+/* Forms */
+
+body.dark input,
+body.dark textarea,
+body.dark select{
+
+    background:#2d333b;
+    color:white;
+    border:1px solid #555;
+
+}
+
+/* Footer */
+
+body.dark footer{
+    color:#9da7b3;
+}
