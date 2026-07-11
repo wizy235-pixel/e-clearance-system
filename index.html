@@ -1,57 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>E-Clearance System</title>
+<title>University E-Clearance Portal</title>
 
 <link rel="stylesheet" href="style.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href=""https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg"
+alt="University Building">" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
 
 </head>
+
 <body>
+
+<!-- ===========================
+     NAVIGATION
+=========================== -->
 
 <header>
 
-<nav>
+<nav class="navbar">
 
 <div class="logo">
-E-Clearance
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<h2>University E-Clearance</h2>
+
 </div>
 
-<ul>
+<ul class="nav-links">
 
-<li><a href="#">Home</a></li>
+<li><a href="index.html" class="active">Home</a></li>
+
 <li><a href="about.html">About</a></li>
-<li><a href="#">Services</a></li>
-<li><a href="#">Contact</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="contact.html">Contact</a></li>
 
 </ul>
 
-<a href="login.html" class="login-btn">Login</a>
+<div class="nav-buttons">
+
+<a href="login.html" class="student-btn">
+
+Student Portal
+
+</a>
+
+<a href="staff-login.html" class="staff-btn">
+
+Staff Portal
+
+</a>
+
+</div>
 
 </nav>
 
-<div class="hero">
+<!-- ===========================
+     HERO
+=========================== -->
 
-<div class="hero-text">
+<section class="hero">
 
-<h1>Digital Student Clearance Made Easy</h1>
+<div class="hero-content">
+
+<span class="badge">
+
+<i class="fa-solid fa-circle-check"></i>
+
+Trusted University Clearance Platform
+
+</span>
+
+<h1>
+
+University E-Clearance Portal
+
+</h1>
 
 <p>
-Complete your departmental, faculty, library,
-and bursary clearance online without stress.
-Fast, secure, and reliable.
+
+Complete your graduation and departmental clearance online with a secure, fast and paperless system. Track your progress, upload documents and receive approvals from every department in one place.
+
 </p>
 
-<div class="buttons">
+<div class="hero-buttons">
 
-<a href="signup.html" class="btn-primary">Get Started</a>
+<a href="login.html" class="primary-btn">
 
-<a href="about.html" class="btn-secondary">Learn More</a>
+Student Login
+
+</a>
+
+<a href="staff-login.html" class="secondary-btn">
+
+Staff Login
+
+</a>
+
+</div>
+
+<div class="hero-stats">
+
+<div>
+
+<h2>12K+</h2>
+
+<p>Students</p>
+
+</div>
+
+<div>
+
+<h2>14</h2>
+
+<p>Departments</p>
+
+</div>
+
+<div>
+
+<h2>98%</h2>
+
+<p>Success Rate</p>
+
+</div>
 
 </div>
 
@@ -59,46 +147,169 @@ Fast, secure, and reliable.
 
 <div class="hero-image">
 
-<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="Students">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80"
+alt="University">
 
 </div>
 
-</div>
+</section>
 
 </header>
 
+<!-- ===========================
+     ANNOUNCEMENTS
+=========================== -->
+
+<section class="announcement">
+
+<h2>
+
+Latest Announcements
+
+</h2>
+
+<div class="announcement-grid">
+
+<div class="announcement-card">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<h3>
+
+Portal Opens
+
+</h3>
+
+<p>
+
+August 5, 2026
+
+</p>
+
+</div>
+
+<div class="announcement-card">
+
+<i class="fa-solid fa-clock"></i>
+
+<h3>
+
+Deadline
+
+</h3>
+
+<p>
+
+September 20, 2026
+
+</p>
+
+</div>
+
+<div class="announcement-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h3>
+
+Portal Status
+
+</h3>
+
+<p>
+
+Online & Available
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     WHY CHOOSE US
+=========================== -->
+
 <section class="features">
 
-<h2>Why Choose Our System?</h2>
+<h2>
 
-<div class="cards">
+Why Use Our Portal?
 
-<div class="card">
+</h2>
 
-<h3>Fast Processing</h3>
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h3>
+
+Secure
+
+</h3>
 
 <p>
-Submit requests digitally and receive approval in minutes.
+
+Your records are protected using modern authentication and secure data management.
+
 </p>
 
 </div>
 
-<div class="card">
+<div class="feature-card">
 
-<h3>Secure Records</h3>
+<i class="fa-solid fa-bolt"></i>
+
+<h3>
+
+Fast
+
+</h3>
 
 <p>
-Your information is protected with modern security standards.
+
+Submit requests and receive departmental approvals much faster than traditional paper processes.
+
 </p>
 
 </div>
 
-<div class="card">
+<div class="feature-card">
 
-<h3>Easy Tracking</h3>
+<i class="fa-solid fa-cloud"></i>
+
+<h3>
+
+Accessible
+
+</h3>
 
 <p>
-Track every stage of your clearance from one dashboard.
+
+Access your clearance information anytime and anywhere using your phone or computer.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-file-circle-check"></i>
+
+<h3>
+
+Paperless
+
+</h3>
+
+<p>
+
+Everything is handled digitally, reducing paperwork and improving efficiency.
+
 </p>
 
 </div>
@@ -106,34 +317,221 @@ Track every stage of your clearance from one dashboard.
 </div>
 
 </section>
+<!-- ===========================
+     HOW IT WORKS
+=========================== -->
 
-<section class="about">
+<section class="process">
 
-<div class="about-text">
+<h2>How The Clearance Process Works</h2>
 
-<h2>About E-Clearance</h2>
+<div class="process-container">
 
-<p>
+<div class="step">
+<div class="number">1</div>
+<h3>Login</h3>
+<p>Students log into the portal using their university credentials.</p>
+</div>
 
-The E-Clearance System simplifies the clearance process
-for students by allowing departments, faculties,
-libraries, and bursaries to verify students online.
+<div class="step">
+<div class="number">2</div>
+<h3>Complete Profile</h3>
+<p>Update your personal information before beginning clearance.</p>
+</div>
 
-This reduces paperwork, saves time, and improves transparency.
+<div class="step">
+<div class="number">3</div>
+<h3>Upload Documents</h3>
+<p>Upload all required documents for verification.</p>
+</div>
 
-</p>
+<div class="step">
+<div class="number">4</div>
+<h3>Department Approval</h3>
+<p>Each department reviews and approves your request.</p>
+</div>
+
+<div class="step">
+<div class="number">5</div>
+<h3>Download Clearance</h3>
+<p>Once approved, download your clearance certificate instantly.</p>
+</div>
 
 </div>
 
 </section>
+
+<!-- ===========================
+     STATISTICS
+=========================== -->
+
+<section class="statistics">
+
+<h2>Portal Statistics</h2>
+
+<div class="stats-grid">
+
+<div class="stat-card">
+<i class="fa-solid fa-user-graduate"></i>
+<h1>12,000+</h1>
+<p>Students</p>
+</div>
+
+<div class="stat-card">
+<i class="fa-solid fa-building-columns"></i>
+<h1>14</h1>
+<p>Departments</p>
+</div>
+
+<div class="stat-card">
+<i class="fa-solid fa-file-circle-check"></i>
+<h1>18,500+</h1>
+<p>Clearance Requests</p>
+</div>
+
+<div class="stat-card">
+<i class="fa-solid fa-star"></i>
+<h1>98%</h1>
+<p>Success Rate</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     FAQ
+=========================== -->
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-container">
+
+<div class="faq-card">
+<h3>Who can use the E-Clearance Portal?</h3>
+<p>Only registered students and authorized university staff can access the portal.</p>
+</div>
+
+<div class="faq-card">
+<h3>Can I complete clearance on my phone?</h3>
+<p>Yes. The portal is fully responsive and works on Android, iPhone, tablets and computers.</p>
+</div>
+
+<div class="faq-card">
+<h3>Can I track my clearance?</h3>
+<p>Yes. Students can monitor approval progress from every department in real time.</p>
+</div>
+
+<div class="faq-card">
+<h3>Is my information secure?</h3>
+<p>Yes. All records are securely stored and only accessible to authorized users.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     CALL TO ACTION
+=========================== -->
+
+<section class="cta">
+
+<h2>Ready To Complete Your Clearance?</h2>
+
+<p>
+
+Login to begin your online clearance process today.
+
+</p>
+
+<div class="cta-buttons">
+
+<a href="login.html" class="primary-btn">
+
+Student Portal
+
+</a>
+
+<a href="staff-login.html" class="secondary-btn">
+
+Staff Portal
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     FOOTER
+=========================== -->
 
 <footer>
 
+<div class="footer-container">
+
+<div>
+
+<h3>University E-Clearance</h3>
+
 <p>
-© 2026 E-Clearance System | All Rights Reserved.
+
+A secure and reliable online platform for student clearance management.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+<li><a href="login.html">Student Login</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>📧 Dyboss2024@gmail.com</p>
+
+<p>📱 +234 814 939 1993</p>
+
+</div>
+
+</div>
+
+<p class="copyright">
+
+© 2026 University E-Clearance Portal. All Rights Reserved.
+
 </p>
 
 </footer>
+<!-- Scroll To Top Button -->
+
+<button id="scrollTopBtn" title="Back to Top">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script src="scroll.js"></script>
 
 </body>
+
 </html>
