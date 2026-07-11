@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Settings | E-Clearance System</title>
+
+<link rel="stylesheet" href="CSS/settings.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-gear"></i>
+
+<h2>E-Clearance</h2>
+
+<p>Staff Portal</p>
+
+</div>
+
+<ul>
+
+<li><a href="staff dashboard.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+
+<li><a href="pending requests.html"><i class="fa-solid fa-file-circle-check"></i><span>Pending Requests</span></a></li>
+
+<li><a href="students.html"><i class="fa-solid fa-user-graduate"></i><span>Students</span></a></li>
+
+<li><a href="departments.html"><i class="fa-solid fa-building"></i><span>Departments</span></a></li>
+
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+
+<li><a href="notifications.html"><i class="fa-solid fa-bell"></i><span>Notifications</span></a></li>
+
+<li class="active"><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+
+</ul>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Settings</h1>
+
+<p>Manage your account and system preferences.</p>
+
+</div>
+
+<button id="saveSettings">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Changes
+
+</button>
+
+</header>
+
+<div class="settings-container">
+
+<!-- PROFILE -->
+
+<section class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</h2>
+
+<div class="profile-box">
+
+<img id="profilePreview"
+
+src="https://i.pravatar.cc/150?img=12"
+
+alt="Profile">
+
+<div>
+
+<input type="file" id="profileImage">
+
+</div>
+
+</div>
+
+<label>Full Name</label>
+
+<input
+type="text"
+id="fullName"
+value="Wisdom Eke">
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="email"
+value="wisdom@example.com">
+
+<label>Phone Number</label>
+
+<input
+type="text"
+id="phone"
+placeholder="+234 xxx xxx xxxx">
+
+</section>
+
+<!-- SECURITY -->
+
+<section class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-lock"></i>
+
+Security
+
+</h2>
+
+<label>Current Password</label>
+
+<input
+type="password"
+id="currentPassword">
+
+<label>New Password</label>
+
+<input
+type="password"
+id="newPassword">
+
+<label>Confirm Password</label>
+
+<input
+type="password"
+id="confirmPassword">
+
+<div class="password-strength">
+
+<div id="strengthBar"></div>
+
+</div>
+
+<p id="strengthText">
+
+Password Strength
+
+</p>
+
+</section>
+<!-- NOTIFICATIONS -->
+
+<section class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-bell"></i>
+
+Notifications
+
+</h2>
+
+<div class="toggle-row">
+
+<span>Email Notifications</span>
+
+<label class="switch">
+
+<input type="checkbox" id="emailNotify" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="toggle-row">
+
+<span>SMS Notifications</span>
+
+<label class="switch">
+
+<input type="checkbox" id="smsNotify">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="toggle-row">
+
+<span>In-App Notifications</span>
+
+<label class="switch">
+
+<input type="checkbox" id="appNotify" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="toggle-row">
+
+<span>Clearance Approval Alerts</span>
+
+<label class="switch">
+
+<input type="checkbox" id="approvalNotify" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</section>
+
+<!-- APPEARANCE -->
+
+<section class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-palette"></i>
+
+Appearance
+
+</h2>
+
+<div class="toggle-row">
+
+<span>Dark Mode</span>
+
+<label class="switch">
+
+<input type="checkbox" id="darkMode">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<h3>Accent Color</h3>
+
+<div class="theme-colors">
+
+<button class="theme blue" data-color="#0b63ce"></button>
+
+<button class="theme green" data-color="#16a34a"></button>
+
+<button class="theme purple" data-color="#7c3aed"></button>
+
+<button class="theme red" data-color="#dc2626"></button>
+
+</div>
+
+</section>
+
+<!-- SYSTEM -->
+
+<section class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-globe"></i>
+
+System
+
+</h2>
+
+<label>Language</label>
+
+<select id="language">
+
+<option>English</option>
+
+<option>French</option>
+
+<option>Spanish</option>
+
+</select>
+
+<label>Time Zone</label>
+
+<select id="timezone">
+
+<option>Africa/Lagos</option>
+
+<option>UTC</option>
+
+<option>Europe/London</option>
+
+<option>America/New_York</option>
+
+</select>
+
+<label>Auto Logout</label>
+
+<select id="logout">
+
+<option>15 Minutes</option>
+
+<option>30 Minutes</option>
+
+<option>1 Hour</option>
+
+<option>Never</option>
+
+</select>
+
+</section>
+
+<!-- ACTION BUTTONS -->
+
+<div class="action-buttons">
+
+<button id="resetSettings">
+
+<i class="fa-solid fa-rotate-left"></i>
+
+Reset
+
+</button>
+
+<button id="saveBottom">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Changes
+
+</button>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="settings.js"></script>
+<script src="common.js"></script>
+</body>
+
+</html>
