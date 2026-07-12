@@ -1,123 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Notifications | University E-Clearance</title>
+<title>Student Notifications</title>
 
-<link rel="stylesheet" href="css/portal.css">
-<link rel="stylesheet" href="css/notifications.css">
+<link rel="stylesheet" href="css/notification.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 </head>
 
 <body>
 
-<nav>
+<div class="dashboard">
+
+<!-- ==========================
+SIDEBAR
+========================== -->
+
+<aside class="sidebar">
 
 <div class="logo">
 
-<i class="fa-solid fa-graduation-cap"></i>
+<i class="fa-solid fa-user-graduate"></i>
 
-<span>University E-Clearance</span>
+<h2>E-Clearance</h2>
 
-</div>
-
-<div class="nav-right">
-
-<div class="search-box">
-
-<i class="fa-solid fa-magnifying-glass"></i>
-
-<input type="text" placeholder="Search...">
-
-</div>
-
-<button class="notification-btn">
-
-<i class="fa-solid fa-bell"></i>
-
-</button>
-
-<div class="student">
-
-<img src="https://i.pravatar.cc/100?img=12">
-
-<div>
-
-<h4>Wisdom Eke</h4>
-
-<small>Student</small>
-
-</div>
-
-</div>
-
-</div>
-
-</nav>
-
-<div class="container">
-
-<aside>
-
-<div class="sidebar-title">
-
-<h2>Student Portal</h2>
+<p>Student Portal</p>
 
 </div>
 
 <ul>
 
 <li>
-
 <a href="dashboard.html">
 
 <i class="fa-solid fa-house"></i>
 
-<span>Dashboard</span>
+Dashboard
 
 </a>
-
 </li>
 
 <li>
-
 <a href="clearance.html">
 
 <i class="fa-solid fa-file-circle-check"></i>
 
-<span>Clearance</span>
+My Clearance
 
 </a>
-
 </li>
 
 <li>
+<a href="documents.html">
 
-<a href="profile.html">
+<i class="fa-solid fa-folder-open"></i>
 
-<i class="fa-solid fa-user"></i>
-
-<span>Profile</span>
+Documents
 
 </a>
-
 </li>
 
 <li class="active">
 
-<a href="notifications.html">
+<a href="notification.html">
 
 <i class="fa-solid fa-bell"></i>
 
-<span>Notifications</span>
+Notifications
+
+<span class="badge" id="notificationCount">
+
+18
+
+</span>
 
 </a>
 
@@ -129,7 +96,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 
 <i class="fa-solid fa-gear"></i>
 
-<span>Settings</span>
+Settings
 
 </a>
 
@@ -137,11 +104,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 
 <li>
 
-<a href="../index.html">
+<a href="index.html" id="logoutBtn">
 
-<i class="fa-solid fa-arrow-left"></i>
+<i class="fa-solid fa-right-from-bracket"></i>
 
-<span>Back to Website</span>
+Logout
 
 </a>
 
@@ -151,113 +118,397 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 
 </aside>
 
-<main>
+<!-- ==========================
+MAIN CONTENT
+========================== -->
 
-<section class="page-title">
+<main class="main-content">
 
-<h1>Notifications</h1>
+<div class="topbar">
 
-<p>Stay updated with your clearance progress and university announcements.</p>
+<div>
 
-</section>
+<h1>
 
-<div class="notification-list">
+Notifications
 
-<div class="notification-card unread success">
+</h1>
 
-<div class="icon">
+<p>
+
+Stay updated with every stage of your clearance.
+
+</p>
+
+</div>
+
+<div class="top-actions">
+
+<button id="markAllRead">
+
+<i class="fa-solid fa-check-double"></i>
+
+Mark All Read
+
+</button>
+
+<button id="notificationSettings">
+
+<i class="fa-solid fa-sliders"></i>
+
+Settings
+
+</button>
+
+</div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchNotification"
+placeholder="Search notifications...">
+
+</div>
+
+<!-- FILTERS -->
+
+<div class="filters">
+
+<button class="filter active" data-filter="all">
+
+All
+
+</button>
+
+<button class="filter" data-filter="unread">
+
+Unread
+
+</button>
+
+<button class="filter" data-filter="approved">
+
+Approved
+
+</button>
+
+<button class="filter" data-filter="pending">
+
+Pending
+
+</button>
+
+<button class="filter" data-filter="rejected">
+
+Rejected
+
+</button>
+
+<button class="filter" data-filter="announcement">
+
+Announcements
+
+</button>
+
+</div>
+
+<!-- NOTIFICATIONS -->
+
+<div class="notifications-container">
+<!-- ==========================
+APPROVED
+========================== -->
+
+<div class="notification-card unread approved">
+
+<div class="notification-icon approved-icon">
 
 <i class="fa-solid fa-circle-check"></i>
 
 </div>
 
-<div class="content">
+<div class="notification-content">
 
 <h3>Library Clearance Approved</h3>
 
-<p>Your Library clearance has been successfully approved.</p>
+<p>
 
-<span>Today • 09:30 AM</span>
+Congratulations! Your Library clearance has been approved successfully.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+<i class="fa-regular fa-clock"></i>
+
+Today • 10:45 AM
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="viewBtn">
+
+View Department
+
+</button>
+
+<button class="readBtn">
+
+Mark Read
+
+</button>
 
 </div>
 
 </div>
 
-<div class="notification-card unread warning">
+</div>
 
-<div class="icon">
+</div>
+
+<!-- ==========================
+PENDING
+========================== -->
+
+<div class="notification-card unread pending">
+
+<div class="notification-icon pending-icon">
 
 <i class="fa-solid fa-hourglass-half"></i>
 
 </div>
 
-<div class="content">
+<div class="notification-content">
 
-<h3>Bursary Clearance Pending</h3>
+<h3>Bursary Review</h3>
 
-<p>Your payment verification is still under review.</p>
+<p>
 
-<span>Yesterday • 2:15 PM</span>
+Your payment receipt is currently being verified.
+
+Estimated review time: 24 Hours.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+<i class="fa-regular fa-clock"></i>
+
+Today • 9:18 AM
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="viewBtn">
+
+Track Progress
+
+</button>
 
 </div>
 
 </div>
 
-<div class="notification-card info">
+</div>
 
-<div class="icon">
+</div>
+
+<!-- ==========================
+REJECTED
+========================== -->
+
+<div class="notification-card unread rejected">
+
+<div class="notification-icon rejected-icon">
+
+<i class="fa-solid fa-circle-xmark"></i>
+
+</div>
+
+<div class="notification-content">
+
+<h3>Medical Centre</h3>
+
+<p>
+
+Your passport photograph is blurred.
+
+Please upload another passport.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+Yesterday • 5:12 PM
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="uploadBtn">
+
+Upload Again
+
+</button>
+
+<button class="detailsBtn">
+
+View Details
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+PAYMENT
+========================== -->
+
+<div class="notification-card payment">
+
+<div class="notification-icon payment-icon">
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+</div>
+
+<div class="notification-content">
+
+<h3>Payment Confirmed</h3>
+
+<p>
+
+Your school fees payment of ₦145,000 has been verified successfully.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+Yesterday • 12:05 PM
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="viewBtn">
+
+Receipt
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+MESSAGE
+========================== -->
+
+<div class="notification-card message">
+
+<div class="notification-icon message-icon">
+
+<i class="fa-solid fa-envelope"></i>
+
+</div>
+
+<div class="notification-content">
+
+<h3>Computer Science Department</h3>
+
+<p>
+
+Please upload your SIWES acceptance letter before Friday.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+Monday • 2:16 PM
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="replyBtn">
+
+Reply
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+ANNOUNCEMENT
+========================== -->
+
+<div class="notification-card announcement">
+
+<div class="notification-icon announcement-icon">
 
 <i class="fa-solid fa-bullhorn"></i>
 
 </div>
 
-<div class="content">
+<div class="notification-content">
 
 <h3>University Announcement</h3>
 
-<p>Clearance portal will be unavailable on Saturday from 10 PM to 12 AM for maintenance.</p>
+<p>
 
-<span>2 Days Ago</span>
+The portal will undergo scheduled maintenance on Saturday from 12:00 AM to 3:00 AM.
 
-</div>
+</p>
 
-</div>
+<div class="notification-footer">
 
-<div class="notification-card success">
+<span>
 
-<div class="icon">
+Sunday • 8:00 PM
 
-<i class="fa-solid fa-laptop"></i>
+</span>
 
-</div>
+<div class="notification-buttons">
 
-<div class="content">
+<button class="viewBtn">
 
-<h3>ICT Unit Approved</h3>
+Read More
 
-<p>Your ICT clearance has been completed successfully.</p>
-
-<span>3 Days Ago</span>
-
-</div>
-
-</div>
-
-<div class="notification-card warning">
-
-<div class="icon">
-
-<i class="fa-solid fa-user-graduate"></i>
-
-</div>
-
-<div class="content">
-
-<h3>Faculty Reminder</h3>
-
-<p>Please visit your Faculty Office to complete the remaining clearance process.</p>
-
-<span>4 Days Ago</span>
+</button>
 
 </div>
 
@@ -265,11 +516,232 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 
 </div>
 
-<footer>
+</div>
+
+<!-- ==========================
+DEADLINE
+========================== -->
+
+<div class="notification-card deadline">
+
+<div class="notification-icon deadline-icon">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+</div>
+
+<div class="notification-content">
+
+<h3>Final Clearance Deadline</h3>
+
+<p>
+
+Only <strong>3 Days Left</strong> to complete your clearance.
+
+Failure to complete clearance before the deadline may delay graduation.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+Urgent
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="viewBtn">
+
+Continue Clearance
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+COMPLETED
+========================== -->
+
+<div class="notification-card completed">
+
+<div class="notification-icon completed-icon">
+
+<i class="fa-solid fa-award"></i>
+
+</div>
+
+<div class="notification-content">
+
+<h3>Congratulations!</h3>
+
+<p>
+
+You have successfully completed all departmental clearances.
+
+You may now download your Clearance Certificate.
+
+</p>
+
+<div class="notification-footer">
+
+<span>
+
+Completed
+
+</span>
+
+<div class="notification-buttons">
+
+<button class="downloadBtn">
+
+Download Certificate
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<!-- ==========================
+EMPTY STATE
+========================== -->
+
+<div class="empty-state" id="emptyState">
+
+<i class="fa-regular fa-bell-slash"></i>
+
+<h2>No Notifications Found</h2>
+
+<p>
+
+You're all caught up!
+
+There are no notifications matching your search.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ==========================
+SETTINGS MODAL
+========================== -->
+
+<div class="notification-modal" id="notificationModal">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2>
+
+Notification Settings
+
+</h2>
+
+<button id="closeModal">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<label class="setting-item">
+
+<input type="checkbox" checked id="emailNotify">
+
+<span>Email Notifications</span>
+
+</label>
+
+<label class="setting-item">
+
+<input type="checkbox" checked id="appNotify">
+
+<span>In-App Notifications</span>
+
+</label>
+
+<label class="setting-item">
+
+<input type="checkbox" checked id="deadlineNotify">
+
+<span>Deadline Reminders</span>
+
+</label>
+
+<label class="setting-item">
+
+<input type="checkbox" checked id="paymentNotify">
+
+<span>Payment Alerts</span>
+
+</label>
+
+<label class="setting-item">
+
+<input type="checkbox" checked id="approvalNotify">
+
+<span>Approval Updates</span>
+
+</label>
+
+<label class="setting-item">
+
+<input type="checkbox" checked id="announcementNotify">
+
+<span>University Announcements</span>
+
+</label>
+
+</div>
+
+<div class="modal-footer">
+
+<button id="saveSettings">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Changes
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+FOOTER
+========================== -->
+
+<footer class="notification-footer-section">
 
 <p>
 
 © 2026 University E-Clearance Portal
+
+</p>
+
+<p>
+
+Student Notification Center
 
 </p>
 
@@ -278,7 +750,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 </main>
 
 </div>
-<script src="js/theme.js"></script>
+
+<script src="common.js"></script>
+
+<script src="notification.js"></script>
 
 </body>
 
