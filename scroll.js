@@ -1,27 +1,20 @@
-const scrollBtn = document.getElementById("scrollTopBtn");
+// ==========================
+// SCROLL TO TOP BUTTON
+// ==========================
 
-window.addEventListener("scroll", () => {
+const scrollTopBtn = document.getElementById("scrollTopBtn");
 
-    if (window.scrollY > 300) {
-
-        scrollBtn.classList.add("show");
-
+window.addEventListener("scroll", function () {
+    if (window.pageYOffset > 300) {
+        scrollTopBtn.classList.add("show");
     } else {
-
-        scrollBtn.classList.remove("show");
-
+        scrollTopBtn.classList.remove("show");
     }
-
 });
 
-scrollBtn.addEventListener("click", () => {
-
+scrollTopBtn.addEventListener("click", function () {
     window.scrollTo({
-
         top: 0,
-
         behavior: "smooth"
-
     });
-
 });
