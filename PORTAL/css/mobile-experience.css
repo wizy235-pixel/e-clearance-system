@@ -1,0 +1,331 @@
+body.student-mobile-experience .mobile-navigation,
+body.staff-mobile-experience .mobile-navigation {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    body.student-mobile-experience,
+    body.staff-mobile-experience {
+        min-width: 320px;
+        padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+    }
+
+    body.student-mobile-experience .mobile-navigation,
+    body.staff-mobile-experience .mobile-navigation {
+        position: fixed;
+        z-index: 1050;
+        top: auto;
+        left: 50%;
+        bottom: max(12px, env(safe-area-inset-bottom, 0px));
+        display: flex;
+        align-items: stretch;
+        justify-content: space-around;
+        width: calc(100% - 32px);
+        max-width: 520px;
+        height: auto;
+        min-height: 72px;
+        padding: 7px;
+        border: 1px solid rgba(255, 255, 255, .76);
+        border-radius: 32px;
+        background: rgba(255, 255, 255, .84);
+        box-shadow: 0 12px 34px rgba(20, 45, 80, .2), inset 0 1px rgba(255, 255, 255, .9);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+        transform: translateX(-50%);
+        transition: transform .24s ease, opacity .2s ease;
+    }
+
+    body.student-mobile-experience .mobile-navigation.is-hidden,
+    body.staff-mobile-experience .mobile-navigation.is-hidden {
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(-50%, calc(100% + 20px));
+    }
+
+    .mobile-navigation__item {
+        position: relative;
+        display: flex;
+        flex: 1 1 0;
+        min-width: 0;
+        min-height: 56px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        border: 0;
+        border-radius: 24px;
+        background: transparent;
+        color: #536176;
+        font: inherit;
+        text-align: center;
+        text-decoration: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .mobile-navigation__item i {
+        font-size: 22px;
+        line-height: 1;
+    }
+
+    .mobile-navigation__item span {
+        max-width: 100%;
+        overflow: hidden;
+        font-size: 10px;
+        font-weight: 500;
+        line-height: 1.2;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .mobile-navigation__item.is-active {
+        background: rgba(11, 99, 206, .1);
+        color: #0b63ce;
+    }
+
+    .mobile-navigation__item.is-active::before {
+        position: absolute;
+        top: 3px;
+        width: 18px;
+        height: 3px;
+        border-radius: 3px;
+        background: #0b63ce;
+        content: "";
+    }
+
+    .mobile-navigation__item:focus-visible {
+        outline: 3px solid #0b63ce;
+        outline-offset: 1px;
+    }
+
+    .mobile-navigation__more {
+        position: relative;
+        display: flex;
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .mobile-navigation__more-button {
+        width: 100%;
+        cursor: pointer;
+    }
+
+    .mobile-navigation__menu {
+        position: absolute;
+        right: 0;
+        bottom: calc(100% + 10px);
+        display: grid;
+        width: min(230px, calc(100vw - 32px));
+        max-height: min(60vh, 420px);
+        gap: 4px;
+        overflow-y: auto;
+        padding: 8px;
+        border: 1px solid rgba(255, 255, 255, .82);
+        border-radius: 20px;
+        background: rgba(255, 255, 255, .96);
+        box-shadow: 0 14px 36px rgba(20, 45, 80, .2);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+    }
+
+    .mobile-navigation__menu[hidden] {
+        display: none;
+    }
+
+    .mobile-navigation__menu-item {
+        min-height: 48px;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 12px;
+        padding: 0 12px;
+        border-radius: 12px;
+        text-align: left;
+    }
+
+    .mobile-navigation__menu-item i {
+        width: 22px;
+        font-size: 18px;
+    }
+
+    .mobile-navigation__menu-item span {
+        font-size: 13px;
+    }
+
+    .student-mobile-experience nav:not(.mobile-navigation) {
+        height: 64px;
+        padding: 0 16px;
+    }
+
+    .student-mobile-experience .container {
+        margin-top: 64px;
+    }
+
+    .student-mobile-experience main,
+    .student-mobile-experience .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 22px 16px 30px;
+    }
+
+    .student-mobile-experience aside.sidebar {
+        display: none;
+    }
+
+    .student-mobile-experience .dashboard {
+        display: block;
+    }
+
+    .student-mobile-experience .search-box {
+        max-width: 100%;
+    }
+
+    .staff-mobile-experience .dashboard {
+        display: block;
+        min-height: 100vh;
+    }
+
+    .staff-mobile-experience .sidebar {
+        display: none;
+    }
+
+    .staff-mobile-experience .main-content {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+        padding: 24px 16px 30px;
+    }
+
+    .staff-mobile-experience .topbar,
+    .staff-mobile-experience .table-header {
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .staff-mobile-experience .top-actions,
+    .staff-mobile-experience .top-actions input,
+    .staff-mobile-experience .top-actions select,
+    .staff-mobile-experience #searchInput,
+    .staff-mobile-experience #searchStudent,
+    .staff-mobile-experience #searchDepartment {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .staff-mobile-experience .table-card,
+    .staff-mobile-experience .report-table {
+        min-width: 0;
+        padding: 18px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .staff-mobile-experience table {
+        min-width: 620px;
+    }
+
+    .staff-mobile-experience .modal,
+    .staff-mobile-experience .notification-modal,
+    .student-mobile-experience .modal,
+    .student-mobile-experience .notification-modal {
+        z-index: 1100;
+        align-items: flex-start;
+        overflow-y: auto;
+        padding: max(16px, env(safe-area-inset-top, 0px)) 12px max(16px, env(safe-area-inset-bottom, 0px));
+    }
+
+    .staff-mobile-experience .modal-content,
+    .staff-mobile-experience .notification-modal .modal-content,
+    .student-mobile-experience .modal-content,
+    .student-mobile-experience .notification-modal .modal-content {
+        width: 100%;
+        max-width: 560px;
+        max-height: calc(100vh - 32px);
+        max-height: calc(100dvh - 32px);
+        margin: auto;
+        overflow-y: auto;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .student-mobile-experience .notification-card {
+        min-width: 0;
+        padding: 18px;
+    }
+
+    .student-mobile-experience .notification-content,
+    .staff-mobile-experience .notification-content {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .student-mobile-experience .notification-buttons button,
+    .staff-mobile-experience .notification-buttons button {
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mobile-navigation__item {
+        border-radius: 22px;
+    }
+
+    .mobile-navigation__item i {
+        font-size: 21px;
+    }
+
+    .student-mobile-experience main,
+    .student-mobile-experience .main-content,
+    .staff-mobile-experience .main-content {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .staff-mobile-experience .summary,
+    .staff-mobile-experience .report-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .staff-mobile-experience .summary-card,
+    .staff-mobile-experience .report-card {
+        min-width: 0;
+        padding: 18px 12px;
+    }
+
+    .staff-mobile-experience .summary-card h2 {
+        font-size: 27px;
+    }
+
+    .staff-mobile-experience .summary-card p,
+    .staff-mobile-experience .report-card p {
+        font-size: 13px;
+    }
+
+    .student-mobile-experience .table-section {
+        padding: 18px;
+    }
+
+    .student-mobile-experience .table-section table {
+        min-width: 560px;
+    }
+
+    .student-mobile-experience .input-group input,
+    .student-mobile-experience .input-group select,
+    .student-mobile-experience .input-group textarea,
+    .staff-mobile-experience input,
+    .staff-mobile-experience select,
+    .staff-mobile-experience textarea {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobile-navigation,
+    .mobile-navigation *,
+    .student-mobile-experience *,
+    .staff-mobile-experience * {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
